@@ -1,7 +1,7 @@
 from datasets import load_dataset
 
 
-dataset = load_dataset("oaimli/scitrek")
+dataset = load_dataset("scitrek/scitrek")
 train_dataset = dataset["train"]
 dev_dataset = dataset["val"]
 test_dataset = dataset["test"]

@@ -64,4 +64,4 @@ if __name__ == "__main__":
         writer.write_all(test_data)
 
     dataset = load_dataset("json", data_files={"train": "train.jsonl", "val": "val.jsonl", "test": "test.jsonl"})
-    dataset.push_to_hub("oaimli/SciTrek")
+    dataset.push_to_hub("scitrek/SciTrek")
